@@ -1,4 +1,4 @@
-36
+37
 莱万汀 Laevatain https://www.fz.wiki/wiki/%E5%B9%B2%E5%91%98/%E8%8E%B1%E4%B8%87%E6%B1%80 1.0 1 6
 艾尔黛拉 Ardelia https://www.fz.wiki/wiki/%E5%B9%B2%E5%91%98/%E8%89%BE%E5%B0%94%E9%BB%9B%E6%8B%89 1.0 -1 6
 余烬 Ember https://www.fz.wiki/wiki/%E5%B9%B2%E5%91%98/%E4%BD%99%E7%83%AC 1.0 -1 6
@@ -20,6 +20,8 @@
 祀 Si https://www.fz.wiki/wiki/%E5%B9%B2%E5%91%98/%E7%A5%80 1.6 14 6
 明河 ArgentFlow https://www.fz.wiki/wiki/%E5%B9%B2%E5%91%98/%E6%98%8E%E6%B2%B3 1.6 16 6
 小刻 Kay https://www.fz.wiki/wiki/%E5%B9%B2%E5%91%98/%E5%B0%8F%E5%88%BB 1.7 17 6
+米米诺 Mimino https://www.fz.wiki/wiki/%E5%B9%B2%E5%91%98/%E7%B1%B3%E7%B1%B3%E8%AF%BA 1.7 -2 5
+噗切娜 Purrchena https://www.fz.wiki/wiki/%E5%B9%B2%E5%91%98/%E5%99%97%E5%88%87%E5%A8%9C 1.5 -2 5
 阿列什 Alesh https://www.fz.wiki/wiki/%E5%B9%B2%E5%91%98/%E9%98%BF%E5%88%97%E4%BB%80 1.0 1 5
 大潘 DaPan https://www.fz.wiki/wiki/%E5%B9%B2%E5%91%98/%E5%A4%A7%E6%BD%98 1.0 1 5
 昼雪 Snowshine https://www.fz.wiki/wiki/%E5%B9%B2%E5%91%98/%E6%98%BC%E9%9B%AA 1.0 1 5
@@ -29,7 +31,6 @@
 狼卫 Wulfgard https://www.fz.wiki/wiki/%E5%B9%B2%E5%91%98/%E7%8B%BC%E5%8D%AB 1.0 1 5
 陈千语 ChenQianyu https://www.fz.wiki/wiki/%E5%B9%B2%E5%91%98/%E9%99%88%E5%8D%83%E8%AF%AD 1.0 1 5
 佩丽卡 Perlica https://www.fz.wiki/wiki/%E5%B9%B2%E5%91%98/%E4%BD%A9%E4%B8%BD%E5%8D%A1 1.0 1 5
-噗切娜 Purrchena https://www.fz.wiki/wiki/%E5%B9%B2%E5%91%98/%E5%99%97%E5%88%87%E5%A8%9C 1.5 12 5
 安塔尔 Antal https://www.fz.wiki/wiki/%E5%B9%B2%E5%91%98/%E5%AE%89%E5%A1%94%E5%B0%94 1.0 1 4
 萤石 Fluorite https://www.fz.wiki/wiki/%E5%B9%B2%E5%91%98/%E8%90%A4%E7%9F%B3 1.0 1 4
 埃特拉 Estella https://www.fz.wiki/wiki/%E5%B9%B2%E5%91%98/%E5%9F%83%E7%89%B9%E6%8B%89 1.0 1 4

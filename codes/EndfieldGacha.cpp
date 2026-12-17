@@ -10,6 +10,7 @@
     2026.10.9：修复了1.5下半伊冯卡池的结束时间错误（2026.10.14=>2026.10.15）（release将于终末地1.6更新后上传）
     2026.10.17：添加了1.6版本卡池
     2026.11.28~2026.11.29、2026.12.5~2026.12.6：重写源代码，添加历史记录保存，优化更新方式，添加1.7版本卡池
+    2026.12.17：修复了不可抽取干员的bug，添加1.7干员 米米诺
 */
 
 // ======导入头文件 开始======
@@ -36,6 +37,18 @@ using namespace std;
 
 // ======结构体定义 开始======
 
+// 比较两个版本号（数值比较，"1.2" < "1.10"；"0" 也能正确处理）
+bool VersionLess(const string& a, const string& b)
+{
+    int a1 = 0, a2 = 0, b1 = 0, b2 = 0;
+    char dot = 0;
+    istringstream sa(a), sb(b);
+    sa >> a1; if(sa >> dot) sa >> a2;
+    sb >> b1; if(sb >> dot) sb >> b2;
+    if(a1 != b1) return a1 < b1;
+    return a2 < b2;
+}
+
 struct CHARACTER                     // 角色信息结构体
 {
     string Chinese;                  // 中文名
@@ -44,15 +57,15 @@ struct CHARACTER                     // 角色信息结构体
     string FirstAppearVersion;       // 第一次出现的版本
     int FirstAppearPool;             // 第一次出现的卡池编号（-1=常驻池，-2=不属于任何卡池，其余为 1~卡池总数）
     short star;                      // 星级    
-    // 通过重载运算符实现优先按星级从大到小，其次按照出现时间从前到后
-    bool operator<(const CHARACTER c) const
+    // 排序：星级从高到低 → 首次出现版本从早到晚（优先按版本）→ 同版本内按卡池先后
+    bool operator<(const CHARACTER& c) const
     {
-        // 此处第一次出现用 string 字典序比较没有问题
-        // 如 1.1 1.2 2.0 （小数位满10进1）
-        // 1.1 与 1.2 ：前两位一致，第三位 1 < 2 ，1.1 比 1.2 前
-        // 1.2 与 2.0 ：第一位不同，1 < 2 ，1.2 比 2.0 前
         if(star != c.star) return star > c.star;
-        else return FirstAppearPool < c.FirstAppearPool;
+        if(FirstAppearVersion != c.FirstAppearVersion)
+            return VersionLess(FirstAppearVersion, c.FirstAppearVersion);
+        if(FirstAppearPool != c.FirstAppearPool)
+            return FirstAppearPool < c.FirstAppearPool;
+        return Chinese < c.Chinese;      // 仍相同则按中文名，保证顺序稳定
     }
 };
 
